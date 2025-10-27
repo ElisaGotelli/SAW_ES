@@ -1,0 +1,46 @@
+/*impostazione per il body */
+body {
+    background-color: lightcyan;
+    border-color: blue;
+    border-width: 10px; /*spessore bordo*/
+}
+
+/* 2. Stile comune a entrambe le immagini */
+.contenitore-immagini img {
+    /* Usiamo la posizione assoluta per sovrapporle.
+       Saranno posizionate rispetto al contenitore. */
+    position: absolute; 
+    
+    /* Diamo una dimensione (es. 250px) */
+    width: 250px;
+    height: 250px;
+    
+    /* Aggiungiamo una transizione per un effetto
+       di cambio più fluido e non istantaneo */
+    transition: z-index 0.3s;
+}
+
+.front-image {
+    top: 20px; 
+    left: 20px; 
+    border: 2px solid lightsalmon; 
+
+    z-index: 2;
+}
+
+.hidden-image {
+    top: 40px; 
+    left: 40px; 
+    border: 2px solid lightgreen; 
+
+    z-index: 1;
+}
+
+.contenitore-immagini:hover .hidden-image {
+    z-index: 2; 
+}
+
+.contenitore-immagini:hover .front-image {
+    z-index: 1; 
+}
+
