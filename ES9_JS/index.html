@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <title>storage</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Impegni della settimana</h1>
+        <form id="modulo">
+            <div class="selezione-giorni">
+                <label><input type="checkbox" name="giorno" value="lunedi"> Lunedì</label>
+                <label><input type="checkbox" name="giorno" value="martedi"> Martedì</label>
+                <label><input type="checkbox" name="giorno" value="mercoledi"> Mercoledì</label>
+                <label><input type="checkbox" name="giorno" value="giovedi"> Giovedì</label>
+                <label><input type="checkbox" name="giorno" value="venerdi"> Venerdì</label>
+                <label><input type="checkbox" name="giorno" value="sabato"> Sabato</label>
+                <label><input type="checkbox" name="giorno" value="domenica"> Domenica</label>
+            </div>
+            <div class="selezione-orario">
+                <label>Dalle <input type="time" id="oraInizio" name="oraInizio" required></label>
+                <label> Alle <input type="time" id="oraFine" name="oraFine" required></label>
+            </div>
+            <div class="impegno">
+                <textarea id="testoImpegno" cols="100" rows="10" placeholder="Descrivi l'impegno..."></textarea>
+            </div>
+            <div class="pulsanti">
+                <button type="button" id="btnAggiorna" class="btn">Aggiorna elenco</button>
+                <button type="button" id="btnSvuota" class="btn">Svuota tutto</button>
+                <button type="button" id="btnElimina" class="btn">Elimina Impegni</button>
+            </div>            
+        </form>
+        
+        <table class ="tab">
+            <tr class="titoli-riga"> 
+                <th>Giorno</th>
+                <th>Impegni</th> 
+            </tr>
+            <tr> 
+                <td>Lunedì</td>
+                <td class="no-impegni" id="lun"> Nessun Impegno</td>
+            </tr>
+            <tr> 
+                <td>Martedì</td>
+                <td class="no-impegni" id="mar"> Nessun Impegno</td>
+            </tr>
+            <tr> 
+                <td>Mercoledì</td>
+                <td class="no-impegni" id="mer"> Nessun Impegno</td>
+            </tr>
+            <tr> 
+                <td>Giovedì</td>
+                <td class="no-impegni" id="gio"> Nessun Impegno</td>
+            </tr>
+            <tr> 
+                <td>Venerdì</td>
+                <td class="no-impegni" id="ven"> Nessun Impegno</td>
+            </tr>
+            <tr> 
+                <td>Sabato</td>
+                <td class="no-impegni" id="sab"> Nessun Impegno</td>
+            </tr>
+            <tr> 
+                <td>Domenica</td>
+                <td class="no-impegni" id="dom"> Nessun Impegno</td>
+            </tr>
+        </table>
+
+        <script src="script.js"></script>
+    </body>
+</html>

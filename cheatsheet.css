@@ -1,0 +1,192 @@
+/*FOGLIO DI STILE*/
+
+/* ---------------------SELETTORE/CLASSE---------------------- */
+/*esempio base: 
+    selettore{
+        property: value; 
+        ..
+        propertyN: valueN;
+
+i selettori sono i tag HTML
+*/
+/*----------------------testo attributi-----------------------*/
+h1 /*puoi mettere un qualsiasi tag detto anche selettore*/
+{
+    /*-------------------------colore------------------- */
+    /*colore del testo*/
+    color: blue;  /*può essere scritto in esadecimale/rgb/rgba*/
+
+    /*----------------------testo generale----------------*/
+    text-align: center; 
+    text-align: right; 
+    text-align: left; 
+    text-align: justify; /* allineato sia a sx che a dx come nei giornali */
+
+    /* sposta la prima riga di un testo avanti */
+    text-indent: 20px;
+
+    /*------------------------testo font-----------------------*/
+    font-family: Arial; /* tipo carattere */
+    font-size: 30px; /* dimensione */
+    font-weight: 20px; /* spessore */
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ---------------------------------------- */
+/* SELETTORI PARTICOLARI */
+/* ---------------------------------------- */
+
+
+
+/* -----------------------SOLO UN TAG----------------- */
+/* utilizzabile solo in un tag */
+#NomeClasse {
+		color: blue;
+}
+
+/*------------------------- IN BASE A POSIZIONE -------------------------- */
+/* n-esimo elemento in generale:
+:nth-of-type(n){
+    propr:value; 
+    .....
+} */
+:nth-of-type(1){
+    color: blue; 
+}
+
+/* n-esimo elemento el
+el:nth-of-type(n){
+    propr:value; 
+} */
+
+p:nth-of-type(3){
+    color:red; 
+}
+
+/* solo in posizione dispari 
+: nth-of_type(odd){
+    propr:value; 
+}*/
+
+:nth-of-type(odd){
+    color: green; 
+}
+
+/* solo in posizione pari 
+: nth-of_type(even){
+    propr:value; 
+}*/
+
+:nth-of-type(even){
+    color: green; 
+}
+
+/* solo in posizione moltiplicabili per I
+: nth-of_type(In){
+    propr:value; 
+}*/
+
+:nth-of-type(3n){
+    color: green; 
+}
+
+/* FIGLIO IN UNA SPECIFICA POSIZIONE e solo se di uno specifico tipo: 
+Il browser si pone due domande, in questo preciso ordine:
+    Chi c'è alla posizione n. 2? (Indipendentemente da che tag è).
+    Quell'elemento è un <p>?
+Se la risposta alla seconda domanda è "NO" (perché magari c'è un div, o un h3), allora la regola viene ignorata. Non passa al successivo, si ferma lì e dice: "Niente, la posizione 2 non è un paragrafo".*/
+
+p:nth-child(3){
+    color: blue;
+}
+
+/* -------------------------------PSEUDOCLASSE-------------------------------- */
+/* Tipologia di selettori che va ad applicarsi solo a certi elementi che presentano una certa proprietà indicata (cioè quando l'elemento di interesse indicato si trova in un determinato stato).  */
+
+/* PRIMA LETTERA: 
+selettore::first-letter{
+...
+} */
+
+p::first-letter{
+    font-size:50px; 
+}
+
+/* PRIMA LINEA: 
+selettore::first-line{
+...
+} */
+
+p::first-line{
+    font-size:50px; 
+}
+
+/* ve ne sono molti altri */
+
+/*-------------------------ATTRIBUTI-------------------------- */
+/* SOLO SELETTORI CON QUEL DETERMINATO ATTRIBUTI /QUEI DET ATTRIBUTI */
+/* SINGOLO 
+[attributo] {
+	proprietà: valore;
+}
+*/
+[title] {
+	color: blue;
+}
+
+/* MULTI ATTRIBUTO */
+[id][name]{
+    background-color: white; 
+}
+
+/* ATTRIBUTI IL CUI VALORE INIZIA CON VAL
+[attr^="val"]{
+...
+} */
+
+[href^="http"]{
+    text-align: center;
+}
+
+/* ATTRIBUTI IL CUI VALORE FINISCE CON VAL
+[attr$="val"]{
+...
+} */
+
+[href$="http"]{
+    color: blue; 
+}
+
+/* ATTRIBUTI IL CUI VALORE CONTIENE VAL
+[attr*="val"]{
+...
+} */
+
+[href*="http"]{
+    color: green;
+}
+
+/* ATTRIBUTI IL CUI VALORE CONTIENE esattamente val
+[attr="val"]{
+...
+} */
+
+[href="http"]{
+    color: green;
+}
+
+/*------------------COMBINAZIONE DI SELETTORI----------------------*/
+/* SENZA DISCENDENZA */
+

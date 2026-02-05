@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="it"> 
+    <head>
+        <title>Gioco Lettere - Drag & Drop</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="game-wrapper">
+            <h1>Trascina e costruisci parole!</h1>
+
+            <div id="source-zone" class="drop-zone" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+
+            <div id="target-zone" class="drop-zone" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+
+            <button id="reset-btn" onclick="initGame()">Nuova Partita</button>
+        </div>
+        
+        <script src="script.js"></script>
+    </body>
+</html>

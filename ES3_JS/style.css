@@ -1,0 +1,80 @@
+/* 1. IMPOSTAZIONI GENERALI DELLA PAGINA */
+body {
+    background-color: #ccc; /* Sfondo grigio */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    
+    /* CENTRATURA PERFETTA NELLO SCHERMO */
+    display: flex;
+    justify-content: center; /* Centro Orizzontale */
+    align-items: center;     /* Centro Verticale */
+    height: 100vh;           /* Altezza 100% della finestra */
+}
+
+/* 2. IL GUSCIO DELLA CALCOLATRICE */
+.container {
+    background-color: white;
+    
+    /* Larghezza fissa (non usare %, altrimenti si deforma) */
+    width: 350px; 
+    padding: 30px;
+    
+    /* BORDO BLU SCURO E ARROTONDATO */
+    border: 3px solid navy;
+    border-radius: 40px; /* Arrotondamento forte come nella foto */
+    
+    /* DISPOSIZIONE VERTICALE DEGLI ELEMENTI (Input -> Bottoni -> Result) */
+    display: flex;
+    flex-direction: column; /* Impila tutto in colonna */
+    align-items: center;    /* Centra tutto al centro */
+    gap: 20px;              /* Spazio verticale tra le 3 righe */
+    
+    /* Ombra opzionale per bellezza */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2); 
+}
+
+/* 3. GLI INPUT (Val1 e Val2) */
+.input {
+    width: 80px;
+    padding: 8px;
+    text-align: center;
+    margin: 0 5px; /* Spazio laterale tra i due input */
+    border: 1px solid #888;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* 4. I BOTTONI ARANCIONI */
+.btn {
+    background-color: orange;
+    color: black;
+    
+    /* Rendiamoli quadrati */
+    width: 50px;
+    height: 50px;
+    
+    font-size: 20pt;
+    font-weight: bold;
+    border: 1px solid black;
+    border-radius: 10px; /* Arrotondamento leggero */
+    
+    cursor: pointer;
+    margin: 0 5px; /* Spazio tra i bottoni */
+    transition: background-color 0.2s; /* Animazione al click */
+}
+
+/* Effetto quando passi sopra col mouse */
+.btn:hover {
+    background-color: darkorange;
+}
+
+/* 5. IL RISULTATO (Res) */
+.res {
+    width: 150px; /* Un po' più largo degli input sopra */
+    padding: 8px;
+    text-align: center;
+    border: 1px solid #888;
+    border-radius: 5px;
+    background-color: #eee; /* Grigino perché è sola lettura */
+    font-weight: bold;
+}

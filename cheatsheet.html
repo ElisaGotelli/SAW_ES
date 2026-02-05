@@ -1,0 +1,293 @@
+<!--Descrizione file html-->
+<!--scelta versione file-->
+<!DOCTYPE html> <!--versione html 5-->
+<html lang="it" dir="ltr"> <!-- creazione del file stesso-->
+<!--come attributi interni ha: 
+    - lang = "it" //indica la lingua del documento (in questo caso è italiano)
+    - dir = "ltr" //il testo deve essere letto da sinistra a destra 
+    - dir = "rtl" //il testo deve essere letto da destra a sinistra
+    - class = ".." //la classe di css 
+    - qualsiasi attributo 
+-->
+    <head> <!-- header/intestazione. serve ad impostare i metadati. In esso: 
+                - non si impostano cose visibili 
+                - indica le specifiche del doc
+                -->
+        <!-- possibili tag-->
+         <!-- titolo della linguetta del browser-->
+        <title>
+                è il titolo che appare nella linguetta in alto che indica la pagina nel browser nell'insieme di tutte le pagine aperte
+        </title>
+
+        <meta  charset = "UTF-8" name ="author" content = "Gotelli Elisa"> <!-- Sono informazioni tecniche per il browser o i motori di ricerca. Alcuni attributi sono: 
+                - charset = "UTF-8" //codifica caratteri
+                - name = ".." indica di che tipo di info stiamo parlando. I + comuni sono: 
+                    -   viewport: Fondamentale per il responsive design su mobile. 
+                    - description: La breve descrizione che appare nei risultati di Google.
+                    - author: Il nome dell'autore della pagina.
+                    - robots: Istruzioni per i motori di ricerca (es. "non indicizzare questa pagina").
+                    - theme-color: Cambia il colore della barra degli indirizzi su browser mobile (es. Chrome su Android).
+                NAME DEVE ESSERE SEMPRE SEGUITO DALL'ATTRIBUTO CONTENT CHE NE CONTIENE IL VALORE: 
+                    <meta name="description" content="Guida completa ai meta tag">
+                    <meta name="author" content="Mario Rossi">
+        -->
+        <link rel="stylesheet" href="nomeFile.css"> <!--Serve principalmente per collegare il design (CSS) e l'icona del sito. Attributi: 
+            - rel = "..." Dice al browser: "Che cos'è questo file esterno rispetto alla pagina che sto leggendo?". Esempi: 
+                - stylesheet: Il più usato in assoluto. Dice che il file collegato è un foglio di stile CSS che decide i colori, i font e il layout.
+                - icon: Indica che l'immagine collegata è la "favicon" (l'iconcina nella scheda del browser).
+                - canonical: Cruciale per la SEO. Dice a Google: "Questa è la versione originale di questa pagina" (utile per evitare penalizzazioni per contenuti duplicati).
+                - alternate: Indica una versione alternativa della pagina (es. una versione tradotta o un feed RSS).
+                pubblicità sulla carta).
+                - preload / prefetch: Istruzioni moderne per la velocità. Dicono al browser di scaricare una risorsa in anticipo perché servirà tra poco.
+
+            - media = "condizione"  Dice al browser: "Carica o applica questo file SOLO se si verifica questa condizione". Serve per ottimizzare il sito.
+                - media="print": Il CSS verrà applicato solo quando l'utente prova a stampare la pagina (utile per nascondere menu e 
+            -->
+        <style> /*serve per indicare del codice css all'interno di html stesso*/
+
+        </style>
+        <script> //serve per scrivere codice javascript dentro html stesso
+
+        </script>
+
+        <base> <!--Specifica l'URL di base (o il target predefinito) per tutti i link relativi contenuti nella pagina. Se usato, deve essere unico.-->
+
+        <noscript> <!--Definisce un contenuto alternativo da mostrare solo se l'utente ha disabilitato JavaScript nel proprio browser.-->
+
+        </noscript>
+
+    </head>
+
+    <body> <!--contenuto stesso del file-->
+
+        <!--titoli-->
+        <h1>titolo grande</h1>
+        <h2> vanno da h1</h2>
+        <h6> a h6</h6>
+
+<!---------------PARAGRAFO------------------------------------------>
+
+        <!--paragrafo-->
+        <p> paragrafo di testo</p>
+
+<!-----------------LISTA---------------------------------------->
+
+        <!--lista semplice numerata-->
+        <ol>
+            <li>elemento 1</li>
+            <li>elemento 2</li>
+        </ol>
+
+        <!--lista non numerata-->
+        <ul>
+            <li>elemento 1</li>
+            <li>elemento 2</li>
+        </ul>
+
+        <!--lista+titolo-->
+        <!--metodo 1-->
+        <figure>
+            <figcaption>Lista della Spesa</figcaption>
+            <ul>
+                <li>Latte</li>
+                <li>Pane</li>
+                <li>Caffè</li>
+            </ul>
+        </figure>
+        
+        <!--metodo 2-->
+        <h3>lista titolo</h3>
+            <ul>
+                <li>Latte</li>
+                <li>Pane</li>
+                <li>Caffè</li>
+            </ul>
+        
+        <!--lista con link-->
+            <ul>
+                <li><a href="https://www.google.com">Vai a Google</a></li>
+                <li><a href="https://www.wikipedia.org">Vai a Wikipedia</a></li>
+                <li><a href="contatti.html">Pagina Contatti</a></li>
+            </ul>
+
+<!------------IMMAGINI--------------------------------------------->
+
+        <!--immagini: devono essere memorizzate su un file a parte-->
+        <img src="foto.png" alt="descrizione alternativa a foto">
+        <!--attributi: 
+            - link della foto: src ="titolo.png"
+            - testo alternativo: alt ="testo"
+            - larghezza: width = "dimensione"
+            - altezza: height = "dimensione"
+            - quando caricare immagine: 
+                - appena aperta la pagina: loading = "eager"
+                - solo quando l'utente scorre la pagina e ci arriva vicino: loading = "lazy"
+            - fornisce informazioni aggiuntive. Appare come un tooltip (una nuvoletta) quando passi il mouse sopra l'immagine : title ="nuvoletta"
+            -->
+
+<!-----------------AUDIO---------------------------------------->  
+        <!--audio: per indicare un audio
+        È obbligatorio mettere controls in modo da rendere visibile il tasto play e pausa 
+        -->  
+        <audio controls> 
+        <!--Attributi: 
+            - controls: mostra i pulsanti di Pausa, Play, volume. è OBBLIGATORIO
+            - autoplay: audio aprte subuto appena la pagina viene caricata 
+            - loop: audio va in loop
+            - muted: audio inizialmnete mutato 
+            - preload: indica quando caricare il file (es: preload ="auto")
+        -->
+        <!--vi possono essere + audio-->
+        <source src ="percorsoFileAudio.mp3" type ="TipoFile">
+        
+        <p> questo testo e tutti i testi dentro questo tag audio apparirannno solo se il browser non supporta il tag audio </p>
+        </audio>
+
+<!-----------------------VIDEO--------------------------------->  
+        <!--inserimento di un video nel file-->
+        <video controls>
+            <source src="film.mp4" type="video/mp4">
+            <track src="sottotitoli.vtt" kind="subtitles" srclang="it" label="Italiano">
+	    </video>
+        <!--
+            In cui: 
+                - <video> = mostra un filmato.
+                - <source> = file video (più formati per compatibilità).
+                - controls = mostra pulsanti.
+                - autoplay, loop, muted, poster = opzioni extra.
+            <track> = aggiunge sottotitoli.
+        -->
+
+<!---------------------LINK------------------------------------>  
+        
+        <!--link tramite testo-->
+        <a href = "https://www.google.com">Questo testo porta a google</a>
+
+        <!--link link tramite immagini-->
+        <a href="pagina.html">
+            <img src="foto.jpg" alt="Foto cliccabile">
+        </a>
+
+        <!--ALTRI ATTRIBUTI: 
+        - target = "..." : Decide se la pagina deve aprirsi nella stessa finestra o in una nuova.
+            - _self (Default): Apre il link nella stessa scheda, sostituendo la pagina attuale.
+            - _blank: Apre il link in una nuova scheda (o finestra).
+        -->
+
+<!---------------------TABELLE------------------------------------>  
+        <table>
+            <tr> <!--creazione riga-->
+                <th>COLONNA INTESTAZIONE</th>
+                <th>INT 2</th>
+            </tr>
+            <tr> 
+                <td>COLONNA DATO</td>
+                <td>DATO 1</td>
+            </tr>
+        </table>
+
+<!---------------------MODULO------------------------------------>  
+        <!--PER RICEVERE DATI SU HTML DALL'UTENTE. sono i form-->
+        <form action ="server.php" method="get">
+         <!--il tag form crea il modulo. Attributi: 
+            - action ="..." : il sito che gestisce i dati dell'utente. Dove vengono inviati i dati    
+            - method = ".." : indica il metodo di invio. Diversi tipi: 
+                - GET: dati visibili nella barra degli indirizzi
+                - POST: dati non visibili. Utile per le passowrd 
+            - enctype = ".." : serve per quando si vuole inviare un file. Devi scrivere enctype="multipart/form-data". Se dimentichi questo attributo, il server riceverà solo il nome del file, ma non il file vero e proprio!
+            - autocomplete: Dice al browser se deve suggerire i dati salvati (es. email, indirizzi) mentre l'utente scrive.
+                - on (Default): Suggerisce i completamenti.
+                - off: Disattiva i suggerimenti (utile per dati bancari o captcha).
+
+        -->   
+            <label for="id-in-tag-input"> <!--serve per rendere cliccabile non solo lo spazio bianco ma un testo descrittivo di cosa si vuole mettere-->
+                testo che leggerò e funzionerà come il bianco
+            </label>
+
+            <input type="text" name="nome" value="valore" id="identificativo" placeholder="testo di esempio">
+            <!--input crea davvero dove indicare i dati. Attributi: 
+                - type = "..." : indica il tipo delcampo ad esempio: 
+                    - "text" : campo di testo 
+                    - "radio" : pulsante circolare per una singola scelta 
+                    - "checkbox" : campo di etsto con i caratteri nascosti (passowrd)
+                    - "submit" : pulsante di invio del modulo 
+                    - "reset" : cancella tutto ciò che è stato scritto prima
+                    - "hidden" : campo nascosto non visibile ma utile per inviare info al server
+                    - "file" : caricamento di un file 
+                    - ne esistono molti altri 
+                - name = "..." : indica come il server destinatario dovrà vedere il dato di tipo type inviato Senza il nome, il server non saprebbe a quale campo appartiene quel dato! 
+                - value = "..." : L’attributo value serve per indicare il valore che un campo <input> invierà al server quando viene inviato il form. Ogni campo <input> infatti ha un nome (name) e un valore (value). Quando l'utente preme INVIA il browser manda la coppia: Name = value 
+            -->
+        </form>
+
+<!---------------------MENU A TENDINA------------------------------------> 
+        <form>
+            <select name ="nome del menu" id="id" required > 
+                <!--Attributi: 
+                    - name = "..." : nome del dato che verrà inviato al server 
+                    - id = "...." : identificatore per le label 
+                    - required: indica che è obbligatorio selezionare uno degli elementi per poter inviare il modulo
+                    - multiple: Il menu si "srotola" e diventa un riquadro dove puoi selezionare più voci contemporaneamente (usando Ctrl o Cmd + click).
+                    - size: definisce quante righe mostrare assieme se si usa multiple 
+                    - disabled: disattiva l'intero menu (diventa non cliccabile e grigio)
+                -->
+                    <option value = "valore"> 
+                        <!--le varie opzioni. Attributi: 
+                            - value: ".." : valore che viene spedito se si sceglie questa opzione
+                            - selected : Serve per pre-impostare una scelta. Quell'opzione apparirà già selezionata appena carichi la pagina.
+                            - disabled: questa opzione non sarà selezionabile 
+                        -->
+                            testo che appare nel menu
+                    </option>
+                    <option value ="valore 2" selected>
+                        seconda opzione di prova
+                    </option>
+            </select>
+        </form>
+
+<!---------------------AREA DI TESTO------------------------------------> 
+<!--SERVE A creare un area di etsto dove si può scrivere-->
+    <!--attributi: 
+        - nome = "..." : nome per far capire al server cosa stiamo inviando
+        - cols ="numero" : numero di caratteri che vi stanno in larghezza 
+        - rows = "numero" : numero di righe 
+        - placeholders = "testo in grigetto" : testo suggerimento s enon si scrive nulla in textarea 
+        - disabled: disattiva il campo 
+        - required: rende il campo obbligatorio
+    -->
+        <form>
+            <textarea cols="200" rows = "133" placeholder = "suggerimento di possibile testo"></textarea>
+        </form>
+
+<!---------------------BLOCCHI------------------------------------> 
+<!--tag che permettono di organizzare la pagina html in blocchi in modo da poter utilizzare meglio CSS-->
+        <!--VAI A CAPO DOPO-->
+        <div> 
+            <!--ci metti i tag che vuoi-->
+        </div>
+
+        <!--NON VAI A CAPO DOPO-->
+        <span> 
+            <!--ci metti i tag che vuoi-->
+        </span>
+
+<!----------------------PULSANTI-----------------------------------> 
+        <form>
+            <button>
+                TESTO DEL PULSANTE
+            <!--ATTRIBUTI: 
+                - type = "..." : tipo del pulsante. Ve ne sono tre: 
+                    - submit 
+                    - reset 
+                    - button (non fa nulla da solo ma può eseguire azioni con js)
+                - name = "..." : nome del pulsante
+                - value = ".." valore inviato al server 
+                - disabled: disabilitato 
+                - onclick = "azione js" : fa partire appena viene cliccato il pulsante l'azione specificata
+                - form: collega il pulsante ad un form
+            -->
+            </button>
+        </form>
+
+    </body>
+</html>

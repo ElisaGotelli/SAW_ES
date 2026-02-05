@@ -1,0 +1,73 @@
+/* Reset e sfondo generale */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.game-wrapper {
+    text-align: center;
+    width: 90%;
+    max-width: 800px;
+}
+
+h2 {
+    color: #444;
+    margin-bottom: 30px;
+}
+
+/* Zone di rilascio (i grandi rettangoli tratteggiati) */
+.drop-zone {
+    background-color: #fff;
+    border: 2px dashed #ccc;
+    border-radius: 10px;
+    min-height: 120px;
+    margin-bottom: 20px;
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: background 0.3s;
+}
+
+/* Lettere (i quadratini blu) */
+.letter {
+    width: 45px;
+    height: 45px;
+    background-color: #2196F3;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    cursor: grab;
+    user-select: none; /* Impedisce di selezionare il testo mentre si trascina */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.letter:active {
+    cursor: grabbing;
+}
+
+/* Pulsante Nuova Partita */
+#reset-btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+#reset-btn:hover {
+    background-color: #45a049;
+}

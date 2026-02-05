@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it"> <!--il gioco sarà in lingua italiana -->
+<head>
+    <meta charset="UTF-8" name ="author" content="Gotelli Elisa"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--per avere una web responsive app-->
+    <title>GameSAW Wordle</title> <!--titolo nella barra di ricerca-->
+    <link rel="stylesheet" href="style.css"> <!--collegamento al file css-->
+</head>
+<body><!--pulsante del menu a tendina-->
+
+    <div class="header-bar">
+        <label class="menu-icon">
+            <input type="checkbox" id="menu-toggle"> 
+            &#9776;</label>
+        <h1 class="logo">GameSAW Wordle</h1>
+        <div class="spacer"></div>
+    </div>
+
+    <div class="sidebar">
+        <div class="sidebar-header">MENU</div>
+        <ul class="menu">
+            <li><a href="home.php">🏠 Home</a></li>
+            <li><a href="profilo.php">👤 Profilo</a></li>
+            <li><a href="classifica.php">🏆 Classifica</a></li>
+            <li class="separatore"></li>
+            <li><a href="logout.php" class="logout">🚪 Logout</a></li>
+        </ul>
+    </div>
+
+    <label for="menu-toggle" class="overlay"></label>
+
+    <div class="contenitore-gioco">
+        
+        <div class="titolo">
+            <h1>INDOVINA LA PAROLA</h1>
+            <p>Hai 6 tentativi. Indovina la parola di 5 lettere.</p>
+        </div>
+
+        <div class="griglia">
+            
+            <div class="riga">
+                <div class="casella"></div><div class="casella"></div><div class="casella"></div><div class="casella"></div><div class="casella"></div>
+            </div>
+
+            <div class="riga">
+                <div class="casella"></div><div class="casella"></div><div class="casella"></div><div class="casella"></div><div class="casella"></div>
+            </div>
+
+            <div class="riga">
+                <div class="casella"></div><div class="casella"></div><div class="casella"></div><div class="casella"></div><div class="casella"></div>
+            </div>
+
+            <div class="riga">
+                <div class="casella"></div><div class="casella"></div><div class="casella"></div><div class="casella"></div><div class="casella"></div>
+            </div>
+
+            <div class="riga">
+                <div class="casella"></div><div class="casella"></div><div class="casella"></div><div class="casella"></div><div class="casella"></div>
+            </div>
+
+            <div class="riga">
+                <div class="casella"></div><div class="casella"></div><div class="casella"></div><div class="casella"></div><div class="casella"></div>
+            </div>
+
+        </div>
+
+        <div class="area-comandi">
+            <form action="game.php" method="POST">
+                <input type="text" name="parola" maxlength="5" placeholder="SCRIVI..." required autocomplete="off">
+                <button type="submit" class="btn-invia">INVIA</button>
+            </form>
+            <div class="messaggio-errore" style="display:none;">Parola non valida</div>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,22 +1,57 @@
-//input 
-let a = parseInt(prompt("Indica il primo numero")); //input 1 è una stringa quindi bisogna trasformarlo in numero
-let b = parseInt(prompt("Indica il secondo numero")); //input 2 è una stringa quindi bisogna trasformarlo in numero
+let a,b, res; 
 
-prompt("il risultato è: ", a+b); //output 
-
-let myarray = [0,0,0]; 
-//myarray[3] = 12; 
-
-//stampa su pagina non come pop-up
-/*
-for (let i = 0; i < myarray.length; i++) {
-    document.write("elemento " + i + ": " + myarray[i] + "<br>");
-}
-    */
-
-//stampa come pop-up: 
-for (let i = 0; i < myarray.length; i++) { //con <= continua all'infinito
-    myarray[i] = i*10; 
-    alert("elemento " + i + ": " + myarray[i]);
+function controlloNaN(num1, num2) {
+    if (isNaN(num1) || isNaN(num2)) { 
+        document.getElementById("result").value = "ERRORE. Hai inserito un valore incorretto"; 
+        return false;
+    }
+    return true;
 }
 
+let sum = document.getElementById("sum");
+sum.addEventListener("click", () => {
+    a = parseFloat(document.getElementById("firstV").value);
+    b = parseFloat(document.getElementById("secondV").value);
+    if (controlloNaN(a, b)) {
+        res = a + b;
+        document.getElementById("result").value = res;
+    }
+});
+
+let sub = document.getElementById("sub");
+sub.addEventListener("click", () => {
+    a = parseFloat(document.getElementById("firstV").value);
+    b = parseFloat(document.getElementById("secondV").value);  
+
+    if (controlloNaN(a, b)) {
+        res = a-b;
+        document.getElementById("result").value = res;
+    }
+});
+
+let mult = document.getElementById("mult");
+mult.addEventListener("click", () => {
+    a = parseFloat(document.getElementById("firstV").value);
+    b = parseFloat(document.getElementById("secondV").value);  
+
+    if (controlloNaN(a, b)) {
+        res = a*b;
+        document.getElementById("result").value = res;
+    }
+});
+
+let divi = document.getElementById("divi");
+divi.addEventListener("click", () => {
+    a = parseFloat(document.getElementById("firstV").value);
+    b = parseFloat(document.getElementById("secondV").value);  
+
+    if(b==0){
+        document.getElementById("result").value = "ERRORE: divisione per zero";
+        return;
+    }
+
+    if (controlloNaN(a, b)) {
+        res = a/b;
+        document.getElementById("result").value = res;
+    }
+});

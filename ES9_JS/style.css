@@ -1,0 +1,61 @@
+body{
+    margin: 40px 20px; 
+    font-size: auto;
+    color: black; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+div{
+    display: flex;
+    align-items: center;    /* Centratura verticale */
+    justify-content: center; /* AGGIUNTO: Centratura orizzontale (per la textarea!) */
+    width: 100%;
+    margin-bottom: 15px;
+    gap: 15px;
+}
+
+.selezione-giorni label{
+    padding: 10px;
+    cursor: pointer; 
+    display: inline-block; 
+    transition: background 0.3s;
+}
+
+.selezione-giorni label:has(input:checked){
+    color: red;
+    font-weight: bold;
+}
+
+button{
+    border: 1px solid black; 
+}
+
+button:hover{
+    background-color: lightcoral;
+    color: black; 
+    border: 1px solid red; 
+    transform: translateY(-2px);
+}
+
+table{
+    width: 80%;
+    margin-top: 20px;
+    /* Fonde i bordi delle celle in linee singole */
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th,td{
+    border: 1px solid grey;
+}
+
+.titoli-riga{
+    background-color: lightgray;
+    font-weight: bold;
+}
+
+.no-impegni{
+    font-style:italic;
+}
